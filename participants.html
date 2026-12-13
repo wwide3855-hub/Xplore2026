@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XPLORE - Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>XPLORE</h1>
+    <p>Administrator Dashboard</p>
+    <span>PARTICIPANT MANAGEMENT</span>
+</header>
+
+<main class="container">
+
+    <section class="card">
+        <div class="admin-heading">
+            <h2>Participant Dashboard</h2>
+            <a href="index.html" class="button-link">Registration Page</a>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-box">
+                <h3 id="totalCount">0</h3>
+                <p>Total Participants</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 id="promptCount">0/12</h3>
+                <p>Prompt Pixel</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 id="darkCount">0/12</h3>
+                <p>Darkbyte</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 id="adventureCount">0/12</h3>
+                <p>adVenture</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 id="chaosCount">0/12</h3>
+                <p>Chaos Theory</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="card">
+
+        <h2>Registered Participants</h2>
+
+        <div class="filters">
+
+            <input type="search" id="search"
+                   placeholder="Search by Roll No or Name">
+
+            <select id="filterEvent">
+                <option value="All">All Events</option>
+                <option value="Prompt Pixel">Prompt Pixel</option>
+                <option value="Darkbyte">Darkbyte</option>
+                <option value="adVenture">adVenture</option>
+                <option value="Chaos Theory">Chaos Theory</option>
+            </select>
+
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Sl.No</th>
+                        <th>Event</th>
+                        <th>Roll No</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="participantTable"></tbody>
+            </table>
+        </div>
+
+        <p id="emptyMessage" class="empty-message">
+            No participants registered yet.
+        </p>
+
+    </section>
+
+    <section class="card">
+        <h2>Download CSV</h2>
+        <p class="subtitle">
+            Download all participants or select a particular event.
+        </p>
+
+        <div class="download-actions">
+            <button id="downloadAll" class="download">
+                Download All Participants
+            </button>
+
+            <button id="downloadFiltered" class="event-download">
+                Download Selected Event
+            </button>
+        </div>
+    </section>
+
+</main>
+
+<footer>© 2026 XPLORE | Admin Dashboard</footer>
+
+<script src="participants.js"></script>
+</body>
+</html>
