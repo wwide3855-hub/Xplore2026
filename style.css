@@ -112,7 +112,7 @@ input:focus, select:focus {
 button, .button-link {
     display: inline-block;
     padding: 12px 16px;
-    background: #f1f1f4;
+    background: #3434dd;
     color: white;
     border: none;
     border-radius: 7px;
@@ -124,7 +124,7 @@ button, .button-link {
 }
 
 button:hover, .button-link:hover {
-    background: #ededf2;
+    background: #3434dd;
 }
 
 button:disabled {
