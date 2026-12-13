@@ -123,9 +123,7 @@ button {
     cursor: pointer;
 }
 
-button:hover {
-    background: #0c0c75;
-}
+
 
 
 button:disabled {
