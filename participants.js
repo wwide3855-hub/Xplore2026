@@ -156,21 +156,24 @@ function csvCell(value) {
 
 // Download CSV
 
-function downloadCSV(participants, filename) {
 
-    if (participants.length === 0) {
-        alert("No participants available to download!");
-        return;
-    }
+function downloadCSV() {
+    const participants = JSON.parse(
+        localStorage.getItem("xplore_registrations") || "[]"
+    );
 
     const headers = [
         "Event",
-        "Roll Number",
+        "Roll No",
         "Name",
         "Email",
-        "Phone Number",
+        "Phone No",
         "Registration Date"
     ];
+
+    const escapeCSV = (value) => {
+        return `"${String(value ?? "").replace(/"/g, '""')}"`;
+    };
 
     const rows = participants.map(p => [
         p.event,
@@ -181,30 +184,29 @@ function downloadCSV(participants, filename) {
         p.registeredAt || ""
     ]);
 
-    const csv = [
-        headers,
-        ...rows
-    ].map(row =>
-        row.map(csvCell).join(",")
-    ).join("\\r\\n");
+    const csvContent = [
+        headers.map(escapeCSV).join(","),
+        ...rows.map(row => row.map(escapeCSV).join(","))
+    ].join("\r\n");
 
     const blob = new Blob(
-        ["\\uFEFF" + csv],
+        ["\uFEFF" + csvContent],
         { type: "text/csv;charset=utf-8;" }
     );
 
     const url = URL.createObjectURL(blob);
-
     const link = document.createElement("a");
+
     link.href = url;
-    link.download = filename;
+    link.download = "Xplore_All_Participants.csv";
 
     document.body.appendChild(link);
     link.click();
-    link.remove();
 
+    document.body.removeChild(link);
     URL.revokeObjectURL(url);
 }
+
 
 // Download all participants
 
