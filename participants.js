@@ -2,10 +2,10 @@
 const STORAGE_KEY = "xplore_registrations";
 
 const EVENTS = [
-    "Prompt Pixel",
-    "Darkbyte",
-    "adVenture",
-    "Chaos Theory"
+    "Prompt Pixel - Two Brains,One Vision",
+    "Darkbyte - Beyond The Truth",
+    "adVenture - Create The Craze",
+    "Chaos Theory - Expect The Unexpected"
 ];
 
 const LIMIT = 12;
