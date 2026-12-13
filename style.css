@@ -127,6 +127,10 @@ button:hover, .button-link:hover {
     background: #3b3bdb;
 }
 
+#registerBtn{
+    background: #e1e1e8;
+}
+
 button:disabled {
     background: #94a3b8;
     cursor: not-allowed;
