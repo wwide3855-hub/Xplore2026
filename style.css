@@ -124,7 +124,7 @@ button, .button-link {
 }
 
 button:hover, .button-link:hover {
-    background: #3434dd;
+    background: #3b3bdb;
 }
 
 button:disabled {
