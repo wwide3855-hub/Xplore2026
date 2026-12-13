@@ -1,9 +1,9 @@
 
 const EVENTS = [
-    "Prompt Pixel - Two Brains,One Vision",
-    "Darkbyte - Beyond The Truth",
-    "adVenture - Create The Craze",
-    "Chaos Theory - Expect The Unexpected"
+    "Prompt Pixel",
+    "Darkbyte",
+    "adVenture",
+    "Chaos Theory"
 ];
 
 const LIMIT = 12;
