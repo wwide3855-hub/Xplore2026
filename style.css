@@ -123,13 +123,10 @@ button, .button-link {
     cursor: pointer;
 }
 
-button:hover, .button-link:hover {
+button:hover {
     background: #3b3bdb;
 }
 
-#registerBtn{
-    background: #e1e1e8;
-}
 
 button:disabled {
     background: #94a3b8;
